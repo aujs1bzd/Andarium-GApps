@@ -4,7 +4,13 @@
 
 Android 17（API 37）ARM64版の[Andarium](https://github.com/imxieyi/Kernarium)向けに、手元でMagiskモジュールを作る非公式ツールです。Google、Andarium、MindTheGappsとは提携していません。
 
-**実機未検証です。** Google Play開発者サービスをEROFS形式のAPEXから取り出し、Playストア、Googleサービスフレームワーク、Partner Setupと一緒に特権アプリとして配置します。配布元と構成が異なるため、起動、ログイン、ダウンロード、更新に失敗する可能性があります。端末認証や整合性検査を回避する機能はありません。
+Google Play開発者サービスをEROFS形式のAPEXから取り出し、Playストア、Googleサービスフレームワーク、Partner Setupと一緒に特権アプリとして配置します。配布元と構成が異なるため、起動、ログイン、ダウンロード、更新に失敗する可能性があります。端末認証や整合性検査を回避する機能はありません。
+
+## 実機での動作報告 · v0.1 · 2026年12月22日
+
+GitHub配布のIPA版でRootを有効にしたiPhone 1台で、Google Playストアが起動し、おすすめアプリが表示されました。YouTubeも動作したとの報告があります。動画再生、課金、再起動後のログイン維持は個別に確認できていません。
+
+<p align="center"><img src="docs/andarium-play-store.jpg" width="320" alt="iOSのアプリ切り替え画面に表示されたAndariumとGoogle Playストア"></p>
 
 ## ビルド
 

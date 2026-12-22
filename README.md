@@ -4,7 +4,13 @@
 
 Experimental offline Magisk module builder for [Andarium](https://github.com/imxieyi/Kernarium) on Android 17 (API 37), ARM64. Unofficial and unaffiliated with Google, Andarium or MindTheGapps.
 
-**Device testing pending.** The builder extracts GMS Core from an EROFS APEX and stages it as a privileged app alongside Play Store, Google Services Framework and Partner Setup. This changes the deployment model. Boot, sign-in, downloads and updates may fail. No certification or integrity bypass is provided.
+The builder extracts GMS Core from an EROFS APEX and stages it as a privileged app alongside Play Store, Google Services Framework and Partner Setup. This changes the deployment model. Boot, sign-in, downloads and updates may fail. No certification or integrity bypass is provided.
+
+## Device report · v0.1 · 2026-12-22
+
+On one iPhone running the GitHub IPA with Root enabled, the Play Store opened and loaded recommendations. The tester also reported that YouTube worked. Video playback, purchases and sign-in persistence after reboot have not been verified separately.
+
+<p align="center"><img src="docs/andarium-play-store.jpg" width="320" alt="Google Play Store open in Andarium in the iOS app switcher"></p>
 
 ## Build locally
 
