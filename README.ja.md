@@ -1,6 +1,8 @@
 # Andarium-GApps
 
 [English](README.md)
+[Web版で変換する](https://aujs1bzd.github.io/Andarium-GApps/) · ブラウザ内で処理します。Chromiumで検証済み、iPhoneのSafariでは未検証です。
+
 
 Android 17（API 37）ARM64版の[Andarium](https://github.com/imxieyi/Kernarium)向けに、手元でMagiskモジュールを作る非公式ツールです。Google、Andarium、MindTheGappsとは提携していません。
 

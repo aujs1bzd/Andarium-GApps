@@ -1,6 +1,8 @@
 # Andarium-GApps
 
 [日本語](README.ja.md)
+[Open the Web Builder](https://aujs1bzd.github.io/Andarium-GApps/) · Local processing in your browser. Tested in Chromium. iPhone Safari testing is pending.
+
 
 Experimental offline Magisk module builder for [Andarium](https://github.com/imxieyi/Kernarium) on Android 17 (API 37), ARM64. Unofficial and unaffiliated with Google, Andarium or MindTheGapps.
 
