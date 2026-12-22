@@ -1,2 +1,26 @@
 # Andarium-GApps
-Experimental offline Magisk module builder for Andarium (Android 17 ARM64). Bring your own MindTheGapps archive. No Google binaries included.
+
+[日本語](README.ja.md)
+
+Experimental offline Magisk module builder for [Andarium](https://github.com/imxieyi/Kernarium) on Android 17 (API 37), ARM64. Unofficial and unaffiliated with Google, Andarium or MindTheGapps.
+
+**Device testing pending.** The builder extracts GMS Core from an EROFS APEX and stages it as a privileged app alongside Play Store, Google Services Framework and Partner Setup. This changes the deployment model. Boot, sign-in, downloads and updates may fail. No certification or integrity bypass is provided.
+
+## Build locally
+
+Use Linux with Python 3.11+ and erofs-utils (tested with 1.8.6). Run as a regular user. Supply your own authorized copy of [MindTheGapps 17 ARM64](https://github.com/MindTheGapps/17.0.0-arm64/releases/tag/MindTheGapps-17.0.0-arm64-20261127_104311). Only this exact ZIP is supported.
+
+```sh
+python3 build.py /path/to/MindTheGapps-17.0.0-arm64-20261127_104311.zip
+```
+
+The builder checks the input SHA-256, verifies 14 payload hashes, parses XML, tests APK and ZIP integrity and replaces dist/Andarium-GApps-v0.1.zip on success. The build runs offline. Keep the output private. Never attach binaries or account data to issues.
+
+## Test and recover
+
+1. Back up your data. Use a disposable, clean Android profile with Root enabled. Confirm Andarium offers safe mode before installing.
+2. Transfer the generated ZIP to Android. In Magisk open Modules, install from storage and restart. Do not flash the upstream ZIP.
+3. Check boot and Play Store launch before considering a test account. Record Andarium and Magisk versions and report each result separately.
+4. If boot fails, use Andarium safe mode to disable modules, remove Andarium GApps Lab in Magisk and restart. Discard the test profile if necessary.
+
+MIT covers original project code only. No third-party binaries are included or licensed here.

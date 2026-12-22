@@ -1,0 +1,11 @@
+/*
+!/.gitignore
+!/README*.md
+!/LICENSE
+!/build.py
+!/template/
+/template/*
+!/template/customize.sh
+!/template/module.prop
+!/template/system.prop
+!/template/checksums.txt

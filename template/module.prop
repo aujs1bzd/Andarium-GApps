@@ -1,0 +1,6 @@
+id=andarium_gapps_lab
+name=Andarium GApps Lab (Android 17 ARM64)
+version=0.1-experimental
+versionCode=1
+author=Codex
+description=Experimental MindTheGapps 20261127 core overlay. GMS outside APEX. Test profile only.
